@@ -1,0 +1,64 @@
+
+
+## Part 1: Theoretical Understanding
+
+### Q1. Differences between TensorFlow and PyTorch
+
+* **Computation Style**
+
+  * TensorFlow uses static computation graphs (defined before running).
+  * PyTorch uses dynamic graphs (built at runtime).
+
+* **Ease of Debugging**
+
+  * PyTorch is easier to debug since it behaves like regular Python code.
+  * TensorFlow requires defining the graph first, which makes debugging harder.
+
+* **Deployment**
+
+  * TensorFlow integrates well with TensorFlow Lite and TensorFlow Serving for deployment.
+  * PyTorch uses TorchScript for deployment, but TensorFlow is more production-ready.
+
+* **When to Choose**
+
+  * Use **TensorFlow** for large-scale production systems and mobile apps.
+  * Use **PyTorch** for research, rapid prototyping, and experiments.
+
+---
+
+### Q2. Use Cases for Jupyter Notebooks in AI Development
+
+1. **Interactive Experimentation**
+
+   * You can test and visualize data, train models, and adjust parameters easily.
+
+2. **Documentation and Collaboration**
+
+   * Code, results, and explanations are stored in one place, helping others understand your work.
+
+3. **Education and Tutorials**
+
+   * Many AI courses and examples use notebooks for hands-on learning.
+
+---
+
+### Q3. How spaCy Enhances NLP Compared to Basic Python
+
+* spaCy provides **tokenization**, **part-of-speech tagging**, and **named entity recognition (NER)** out of the box.
+* It is **faster and optimized in Cython**, while plain Python string methods are slower.
+* spaCy uses **pre-trained models** that understand grammar and context.
+* Basic Python can only find substrings or split text but cannot identify entities like names or organizations.
+
+---
+
+### Comparative Analysis: Scikit-learn vs TensorFlow
+
+| Feature                | Scikit-learn                                                        | TensorFlow                                 |
+| ---------------------- | ------------------------------------------------------------------- | ------------------------------------------ |
+| **Focus**              | Classical machine learning (regression, clustering, decision trees) | Deep learning and neural networks          |
+| **Ease of Use**        | Simple, beginner-friendly API                                       | More complex setup and syntax              |
+| **Best For**           | Small to medium datasets, structured data                           | Large-scale data, images, speech, and text |
+| **Community Support**  | Strong for traditional ML                                           | Large for deep learning and production     |
+| **Example Algorithms** | Logistic Regression, Random Forest, K-Means                         | CNNs, RNNs, Transformers                   |
+
+---

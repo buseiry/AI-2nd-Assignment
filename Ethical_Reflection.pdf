@@ -1,0 +1,37 @@
+Ethical Reflection
+
+MNIST Handwritten Digits CNN
+
+Potential Biases:
+
+The dataset contains mostly digits from certain demographics or handwriting styles.
+
+Model may misclassify digits from underrepresented groups.
+
+Mitigation:
+
+Use TensorFlow Fairness Indicators to measure bias.
+
+Expand training data to include diverse handwriting samples.
+
+Amazon Reviews NER
+
+Potential Biases:
+
+Reviews in informal language, slang, or non-English can lead to missed entities.
+
+Sentiment analysis may misinterpret sarcasm or context.
+
+Mitigation:
+
+Adjust spaCy rules and add training examples for varied language.
+
+Combine rule-based and statistical approaches for fairness.
+
+General Considerations
+
+AI models reflect the data they are trained on; biased or incomplete data can harm fairness.
+
+Transparent reporting, evaluation on diverse datasets, and continual monitoring improve ethical outcomes.
+
+These AI solutions support sustainability by enabling informed decisions without harming underrepresented groups.
